@@ -98,7 +98,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Multitask Genetic Programming for Dynamic Feature Selection and Rule Construction in Imbalanced Environments</h3>
-      <p align="center"><em>1st author · In preparation, not yet submitted</em></p>
+      <p align="center"><em>1st author · Submitted for publication</em></p>
       <p align="center"><a href="https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
@@ -118,9 +118,13 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
       <p align="center"><em>Co-author (3rd author) · Submitted for publication</em></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
+      <p align="center"><em>1st author · Research in process</em></p>
     </td>
   </tr>
 </table>
