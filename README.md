@@ -102,8 +102,9 @@
       <p align="center"><a href="https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3 align="center">Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches</h3>
-      <p align="center"><em>1st author · Submitted for publication</em></p>
+      <h3 align="center">Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches: An Analytical Study</h3>
+      <p align="center"><em>1st author (with Ahsen Khan) · Published, International Journal of Advanced Research, Vol. 3, No. 8, December 2026</em></p>
+      <p align="center"><a href="https://ijournalar.com/site/index.php/ijar/article/view/2026"><img src="https://img.shields.io/badge/Read-Paper-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the paper"/></a></p>
     </td>
   </tr>
   <tr>
@@ -114,6 +115,12 @@
     <td width="50%" align="center" valign="top">
       <h3 align="center">The Role of Artificial Intelligence in Transforming Library Services and Information Management in Academic Institutions in Pakistan</h3>
       <p align="center"><em>Co-author (5th author) · Submitted for publication</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
+      <p align="center"><em>Co-author (3rd author) · Submitted for publication</em></p>
     </td>
   </tr>
 </table>
