@@ -97,9 +97,9 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3 align="center">Multitask Genetic Programming for Dynamic Feature Selection and Rule Construction in Imbalanced Environments</h3>
-      <p align="center"><em>1st author · Submitted for publication</em></p>
-      <p align="center"><a href="https://github.com/azkhan980/MTGP-DFSRC-Multitask-Genetic-Programming"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
+      <h3 align="center">Multitask Genetic Programming for Feature Selection and Rule Construction on Imbalanced Data Streams</h3>
+      <p align="center"><em>1st author (with Tabassum Mujeeb and Sami Ahmed) · Accepted, Spectrum of Engineering Sciences</em></p>
+      <p align="center"><a href="https://github.com/azkhan980/MTGP-DFSRC"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches: An Analytical Study</h3>
@@ -124,7 +124,8 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
-      <p align="center"><em>1st author · Research in process</em></p>
+      <p align="center"><em>Sole author · Submitted to Genetic Programming and Evolvable Machines (Springer)</em></p>
+      <p align="center"><a href="https://github.com/azkhan980/xai-guided-gp-heuristic-design"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
   </tr>
 </table>
@@ -137,7 +138,7 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <h3 align="center">🎓 MSc Data Science</h3>
-      <p align="center"><em>University of East London<br/>London, UK<br/>2025 – 2026</em></p>
+      <p align="center"><em>University of East London<br/>London, UK<br/>2025 – 2027</em></p>
       <p align="center"><strong>Award pending</strong></p>
       <p align="center">Dissertation: Predicting Customer Churn in Banking Using ML &amp; Explainable AI (SHAP)</p>
     </td>
