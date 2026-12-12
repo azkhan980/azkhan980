@@ -98,8 +98,8 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Multitask Genetic Programming for Feature Selection and Rule Construction on Imbalanced Data Streams</h3>
-      <p align="center"><em>1st author (with Tabassum Mujeeb and Sami Ahmed) · Accepted, Spectrum of Engineering Sciences</em></p>
-      <p align="center"><a href="https://github.com/azkhan980/MTGP-DFSRC"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
+      <p align="center"><em>1st author (with Tabassum Mujeeb and Sami Ahmed) · Published, Spectrum of Engineering Sciences, Vol. 4, No. 11, Nov 2026</em></p>
+      <p align="center"><a href="https://thesesjournal.com/index.php/1/article/view/4143"><img src="https://img.shields.io/badge/Read-Paper-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the paper"/></a> <a href="https://github.com/azkhan980/MTGP-DFSRC"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches: An Analytical Study</h3>
@@ -114,13 +114,13 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">The Role of Artificial Intelligence in Transforming Library Services and Information Management in Academic Institutions in Pakistan</h3>
-      <p align="center"><em>Co-author (5th author) · Submitted for publication</em></p>
+      <p align="center"><em>Co-author (5th author) · Research in process</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
-      <p align="center"><em>Co-author (3rd author) · Submitted for publication</em></p>
+      <p align="center"><em>Co-author (3rd author) · Research in process</em></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
