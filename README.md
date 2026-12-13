@@ -120,7 +120,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
-      <p align="center"><em>Co-author (3rd author) · Research in process</em></p>
+      <p align="center"><em>Co-author (3rd author) · Accepted, Revista Sextante, Vol. 34, No. 1, 2026</em></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
