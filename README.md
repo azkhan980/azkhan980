@@ -98,19 +98,19 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Multitask Genetic Programming for Feature Selection and Rule Construction on Imbalanced Data Streams</h3>
-      <p align="center"><em>1st author (with Tabassum Mujeeb and Sami Ahmed) · Published, Spectrum of Engineering Sciences, Vol. 4, No. 11, Nov 2026</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b>, Tabassum Mujeeb, Sami Ahmed · Published, Spectrum of Engineering Sciences, Vol. 4, No. 11, Nov 2026</em></p>
       <p align="center"><a href="https://thesesjournal.com/index.php/1/article/view/4143"><img src="https://img.shields.io/badge/Read-Paper-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the paper"/></a> <a href="https://github.com/azkhan980/MTGP-DFSRC"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Security and Privacy Enhancement in Multi-Cloud Systems Through Intelligent Computing Approaches: An Analytical Study</h3>
-      <p align="center"><em>1st author (with Ahsen Khan) · Published, International Journal of Advanced Research, Vol. 3, No. 8, December 2026</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b>, Ahsen Khan · Published, International Journal of Advanced Research, Vol. 3, No. 8, December 2026</em></p>
       <p align="center"><a href="https://ijournalar.com/site/index.php/ijar/article/view/2026"><img src="https://img.shields.io/badge/Read-Paper-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the paper"/></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Predicting Customer Churn in The Banking Sector Using Machine Learning Techniques</h3>
-      <p align="center"><em>1st author · In preparation, from MSc dissertation</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b> · In preparation, from MSc dissertation</em></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">The Role of Artificial Intelligence in Transforming Library Services and Information Management in Academic Institutions in Pakistan</h3>
@@ -120,18 +120,18 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
-      <p align="center"><em>Co-author (3rd author) · Accepted, Revista Sextante, Vol. 34, No. 1, 2026</em></p>
+      <p align="center"><em>Ahmed Zahid, Hamza Akhtar, <b>Azeem Ahmed Khan</b>, Masood Ahmed · Accepted, Revista Sextante, Vol. 34, No. 1, 2026</em></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
-      <p align="center"><em>Sole author · Submitted to Genetic Programming and Evolvable Machines (Springer)</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b> · Submitted to Genetic Programming and Evolvable Machines (Springer)</em></p>
       <p align="center"><a href="https://github.com/azkhan980/xai-guided-gp-heuristic-design"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Are SHAP Explanations Trustworthy for Anomaly Detectors? An Empirical Study of Explanation Stability Under Noise and Drift in Fraud and Intrusion Detection</h3>
-      <p align="center"><em>Sole author · Research in process</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b> · Research in process</em></p>
       <p align="center"><a href="https://github.com/azkhan980/shap-stability-anomaly-detection"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%"></td>
