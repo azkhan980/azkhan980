@@ -120,7 +120,8 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Beyond Human Control: Exploring Security, Privacy and Ethical Challenges of Autonomous AI Agents in Developing Countries</h3>
-      <p align="center"><em>Ahmed Zahid, Hamza Akhtar, <b>Azeem Ahmed Khan</b>, Masood Ahmed · Accepted, Revista Sextante, Vol. 34, No. 1, 2026</em></p>
+      <p align="center"><em>Ahmed Zahid, Hamza Akhtar, <b>Azeem Ahmed Khan</b>, Masood Ahmed · Published, Revista Sextante, Vol. 34, No. 1, 2026</em></p>
+      <p align="center"><a href="https://doi.org/10.54606/rs.v34i1.246"><img src="https://img.shields.io/badge/Read-Paper-0ea5e9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the paper"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Combining SHAP/LIME Feature Attributions with Genetic Programming for Automated Heuristic Design</h3>
