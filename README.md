@@ -134,7 +134,10 @@
       <p align="center"><em><b>Azeem Ahmed Khan</b> · Research in process</em></p>
       <p align="center"><a href="https://github.com/azkhan980/shap-stability-anomaly-detection"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
-    <td width="50%"></td>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">An Injection-Resistant, Explainable AI Call Screener for Urdu and English Calls, with Encrypted Delivery and a Per-Second Moving Target Defence Lab, Built on a Single Laptop</h3>
+      <p align="center"><em><b>Azeem Ahmed Khan</b> · Research in process</em></p>
+    </td>
   </tr>
 </table>
 
