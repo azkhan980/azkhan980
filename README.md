@@ -9,6 +9,7 @@
 <p align="center">
   <a href="mailto:azkhan980@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/azeemahmedkhan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://orcid.org/0009-0003-0048-9838"><img src="https://img.shields.io/badge/ORCID-0009--0003--0048--9838-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <a href="https://azkhan980.github.io/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio website"/></a>
   <a href="https://github.com/azkhan980/azkhan980/blob/main/azeem_khan_resume.pdf?raw=true"><img src="https://img.shields.io/badge/Download%20CV-PDF-df2500?style=for-the-badge&logo=adobeacrobatreader" alt="Download CV"/></a>
 </p>
@@ -354,6 +355,7 @@
 <p align="center">
   <a href="mailto:azkhan980@gmail.com"><img src="https://img.shields.io/badge/Email-azkhan980%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/azeemahmedkhan/"><img src="https://img.shields.io/badge/LinkedIn-azeemahmedkhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://orcid.org/0009-0003-0048-9838"><img src="https://img.shields.io/badge/ORCID-0009--0003--0048--9838-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
 </p>
 
 <p align="center"><sub>© Azeem Ahmed Khan. Data Scientist &amp; Aspiring Researcher.</sub></p>
