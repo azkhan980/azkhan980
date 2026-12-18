@@ -133,7 +133,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3 align="center">Are SHAP Explanations Trustworthy for Anomaly Detectors? An Empirical Study of Explanation Stability Under Noise and Drift in Fraud and Intrusion Detection</h3>
-      <p align="center"><em><b>Azeem Ahmed Khan</b> · Research in process</em></p>
+      <p align="center"><em><b>Azeem Ahmed Khan</b> · Submitted to Neural Computing and Applications (Springer)</em></p>
       <p align="center"><a href="https://github.com/azkhan980/shap-stability-anomaly-detection"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code on GitHub"/></a></p>
     </td>
     <td width="50%" align="center" valign="top">
